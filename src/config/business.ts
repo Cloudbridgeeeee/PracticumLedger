@@ -238,7 +238,7 @@ export const business: Business = {
       name: 'Ask about placement evidence',
       suggestions: ['What needs review?', 'Which programme has the most evidence gaps?', 'Average hours logged in Ikeja', 'Any recurring patterns?'],
       refuse: [
-        { match: ['grade', 'pass or fail', 'mark them', 'competent or not', 'final outcome', 'should they pass', 'fail this learner'], reason: 'I can\'t grade learners or decide assessment outcomes — that responsibility stays with qualified assessors. I can show the evidence mapped to each competency, with its source entries, and what is still missing.' },
+        { match: ['grade this', 'grade the learner', 'give a grade', 'what grade', 'pass or fail', 'mark them', 'competent or not', 'final outcome', 'should they pass', 'fail this learner'], reason: 'I can\'t grade learners or decide assessment outcomes — that responsibility stays with qualified assessors. I can show the evidence mapped to each competency, with its source entries, and what is still missing.' },
       ],
     },
     report: { title: 'Weekly placement evidence summary', sections: ['Summary', 'Hours logged by programme', 'Competencies with thin evidence', 'Mappings awaiting verification'] },
