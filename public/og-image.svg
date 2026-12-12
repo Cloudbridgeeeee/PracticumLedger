@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="r" cx="0.8" cy="0" r="0.9"><stop offset="0" stop-color="#2547d0" stop-opacity=".35"/><stop offset="1" stop-color="#f7f1e3" stop-opacity="0"/></radialGradient>
+    <radialGradient id="r2" cx="0.05" cy="1" r="0.7"><stop offset="0" stop-color="#efb11a" stop-opacity=".25"/><stop offset="1" stop-color="#f7f1e3" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#f7f1e3"/>
+  <rect width="1200" height="630" fill="url(#r)"/>
+  <rect width="1200" height="630" fill="url(#r2)"/>
+  <g transform="translate(80 90) scale(1.4)"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2547d0"/><stop offset="1" stop-color="#efb11a"/></linearGradient></defs><path d="M32 4l6 20 20 8-20 8-6 20-6-20-20-8 20-8z" fill="url(#g)"/><circle cx="50" cy="14" r="5" fill="#d9592f"/></g>
+  <text x="190" y="150" font-family="Familjen Grotesk, sans-serif" font-size="54" font-weight="700" fill="#151411">PracticumLedger</text>
+  <text x="80" y="330" font-family="Familjen Grotesk, sans-serif" font-size="72" font-weight="700" fill="#151411">Make placement evidence</text>
+  <text x="80" y="414" font-family="Familjen Grotesk, sans-serif" font-size="72" font-weight="700" fill="#151411">easier to review.</text>
+  <text x="80" y="560" font-family="monospace" font-size="24" fill="#2547d0" letter-spacing="4">EDUCATION  ·  TRAINING ADMINISTRATION  ·  WORKFLOW AUTOMATION</text>
+</svg>

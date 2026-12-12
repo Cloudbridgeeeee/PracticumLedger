@@ -1,0 +1,16 @@
+{
+  "name": "PracticumLedger",
+  "short_name": "PracticumLedger",
+  "description": "Placement evidence software for vocational programmes. PracticumLedger collects placement hours, activities and supervisor feedback, maps narrative observations to competency rubrics with a citation to the source, and shows assessors where evidence is missing — so coordinators review complete, traceable records.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f1e3",
+  "theme_color": "#f7f1e3",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
