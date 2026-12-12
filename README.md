@@ -7,10 +7,10 @@ Placement evidence software for vocational programmes. PracticumLedger collects 
 Marketing website and interactive product demonstration for PracticumLedger.
 
 - Industry: Education, Training Administration, Workflow Automation
-- Founder: Bisola Akande (Founder & CEO)
+- Founder: Morenike Fashola (Founder & CEO)
 - Co-founder: Ifeanyi Okeke (Co-founder & CTO)
 
-- Contact: bisola@practicumledger.top
+- Contact: morenike@practicumledger.top
 - Business model: Per active learner on placement
 
 ## Stack

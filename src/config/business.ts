@@ -4,7 +4,7 @@ export const business: Business = {
   slug: 'practicumledger',
   name: 'PracticumLedger',
   domain: 'practicumledger.top',
-  email: 'bisola@practicumledger.top',
+  email: 'morenike@practicumledger.top',
   tagline: 'Make placement evidence easier to review.',
   industries: ['Education', 'Training Administration', 'Workflow Automation'],
   description:
@@ -45,10 +45,10 @@ export const business: Business = {
   },
   founders: [
     {
-      name: 'Bisola Akande',
+      name: 'Morenike Fashola',
       role: 'Founder & CEO',
       location: 'Lagos',
-      bio: 'Bisola spent years as a placement coordinator for a vocational college, chasing signed timesheets and reading supervisor notes the night before moderation. Bisola founded PracticumLedger so coordinators and assessors could see, in one place, what evidence a learner has and what is still missing.',
+      bio: 'Morenike spent years as a placement coordinator for a vocational college, chasing signed timesheets and reading supervisor notes the night before moderation. Morenike founded PracticumLedger so coordinators and assessors could see, in one place, what evidence a learner has and what is still missing.',
       focus: ['Placement operations', 'Institution partnerships', 'Product direction'],
       quote: 'Learners do the work on placement. The evidence should not get lost on the way back to college.',
     },
@@ -168,7 +168,7 @@ export const business: Business = {
     heading: 'Built by people who have assembled placement files the night before moderation.',
     paragraphs: [
       'PracticumLedger helps vocational programmes keep placement evidence complete and traceable. It organises hours, tasks and supervisor feedback against each programme\'s competency rubric, so assessors spend their time judging evidence rather than searching for it.',
-      'Bisola Akande ran placements for a vocational college and saw good learners held back by missing paperwork. Ifeanyi Okeke builds the rubric-mapping pipeline and AWS platform, with one rule shared by both founders: every suggestion must point back to its source, and every outcome stays with an assessor.',
+      'Morenike Fashola ran placements for a vocational college and saw good learners held back by missing paperwork. Ifeanyi Okeke builds the rubric-mapping pipeline and AWS platform, with one rule shared by both founders: every suggestion must point back to its source, and every outcome stays with an assessor.',
     ],
     principles: [
       { title: 'Evidence first', body: 'Show the original entry behind every suggestion.' },
