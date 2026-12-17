@@ -2,7 +2,7 @@
 
 **Make placement evidence easier to review.**
 
-Placement evidence software for vocational programmes. PracticumLedger collects placement hours, activities and supervisor feedback, maps narrative observations to competency rubrics with a citation to the source, and shows assessors where evidence is missing — so coordinators review complete, traceable records.
+Placement evidence software for vocational programmes. PracticumLedger collects placement hours, activities and supervisor feedback, maps narrative observations to competency rubrics with a citation to the source, and shows assessors where evidence is missing, so coordinators review complete, traceable records.
 
 Marketing website and interactive product demonstration for PracticumLedger.
 
@@ -43,7 +43,7 @@ Requires Node 20 or later.
 
 | Route | Page |
 | --- | --- |
-| `/` | Home — problem, solution, features, workflow, AWS, safeguards, customers, MVP, pricing, team, roadmap, FAQ |
+| `/` | Home: problem, solution, features, workflow, AWS, safeguards, customers, MVP, pricing, team, roadmap, FAQ |
 | `/product` | Core features in detail |
 | `/how-it-works` | Step-by-step workflow |
 | `/use-cases` | Vocational institutes, Apprenticeship providers, College placement offices |
@@ -57,7 +57,7 @@ Requires Node 20 or later.
 
 ## Editing content
 
-Everything — copy, founders, pricing, AWS services, theme colours and fonts, cursor and transition style, and the workspace data model — lives in `src/config/business.ts`. After changing the theme there, regenerate `src/theme.css` with the values shown in that file (or edit `src/theme.css` directly).
+Everything (copy, founders, pricing, AWS services, theme colours and fonts, cursor and transition style, and the workspace data model) lives in `src/config/business.ts`. After changing the theme there, regenerate `src/theme.css` with the values shown in that file (or edit `src/theme.css` directly).
 
 ## Deploying
 

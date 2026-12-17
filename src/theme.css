@@ -1,31 +1,34 @@
-/* Generated from src/config/business.ts — edit the theme there. */
+/* Brand tokens for PracticumLedger. Cobalt and butter yellow: a school blazer and a highlighter pen.
+   Generated from the theme in src/config/business.ts. */
 @theme {
-  --font-display: "Familjen Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-sans: "Albert Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-mono: "Azeret Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #f7f1e3;
-  --color-surface: #fffaf0;
-  --color-raised: #efe6d1;
-  --color-ink: #151411;
-  --color-soft: #4b4840;
-  --color-faint: #878275;
-  --color-line: #1c1a15;
-  --color-accent: #2547d0;
-  --color-accent2: #efb11a;
-  --color-accent3: #d9592f;
-  --color-on-accent: #ffffff;
-  --color-good: #2e8653;
-  --color-warn: #b98000;
-  --color-bad: #bf3a2c;
+  --color-canvas: #f7f4ec;
+  --color-surface: #fcfbf8;
+  --color-raised: #e7e5df;
+  --color-ink: #111936;
+  --color-soft: #515669;
+  --color-faint: #90919a;
+  --color-line: #111936;
+  --color-accent: #2a44a8;
+  --color-accent2: #f3c94e;
+  --color-accent3: #f6e5b6;
+  --color-mint: #dcdde3;
+  --color-deep: #1e3179;
+  --color-on-accent: #f7f4ec;
+  --color-good: #2f7d5b;
+  --color-warn: #c98a1e;
+  --color-bad: #c2412d;
 
-  --radius-card: 16px;
-  --radius-ctl: 10px;
-  --radius-btn: 10px;
+  --radius-card: 22px;
+  --radius-ctl: 12px;
+  --radius-btn: 999px;
 }
 
 :root {
   color-scheme: light;
-  --display-weight: 700;
-  --display-tracking: -0.03em;
+  --display-weight: 600;
+  --display-tracking: -0.035em;
 }
