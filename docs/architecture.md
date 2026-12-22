@@ -1,4 +1,4 @@
-# PracticumLedger — proposed AWS architecture
+# PracticumLedger: proposed AWS architecture
 
 PracticumLedger is designed on AWS as a submission and review service: activity logs and supervisor feedback come in through secure endpoints, are organised against each programme's competency rubric, and stay traceable to the original entry. Bedrock suggests evidence mappings with citations, Lambda runs completion checks, and coordinators and assessors keep responsibility for final outcomes.
 
@@ -37,7 +37,7 @@ Holds submitted logs, signed timesheets and photo evidence, encrypted at rest wi
 
 **Role:** Run completeness checks
 
-Checks every placement against programme requirements — hours logged, records per competency, outstanding signatures — and updates flags whenever a new entry arrives.
+Checks every placement against programme requirements (hours logged, records per competency, outstanding signatures) and updates flags whenever a new entry arrives.
 
 ### Amazon DynamoDB
 
@@ -53,16 +53,16 @@ Manages separate sign-in for learners, workplace supervisors, coordinators and a
 
 ## Principles
 
-- **Cited, not invented** — Every suggested mapping points to the original observation it came from.
-- **Assessors decide** — AI organises evidence; it never awards a grade or outcome.
-- **Originals preserved** — Submitted entries are versioned and never edited after sign-off.
+- **Cited, not invented**. Every suggested mapping points to the original observation it came from.
+- **Assessors decide**. AI organises evidence; it never awards a grade or outcome.
+- **Originals preserved**. Submitted entries are versioned and never edited after sign-off.
 
 ## Safeguards
 
-- **Assessors decide outcomes** — PracticumLedger suggests where evidence fits. Qualified assessors verify every mapping and own the result.
-- **Source on every suggestion** — Each mapping highlights the sentence it relied on, so reviewers can check it in seconds.
-- **No grading by AI** — The system never marks learners as competent or not yet competent. It shows evidence and gaps.
-- **Learner data protected** — Role-based access, encryption and a full log of who viewed, accepted or rejected what.
+- **Assessors decide outcomes**. PracticumLedger suggests where evidence fits. Qualified assessors verify every mapping and own the result.
+- **Source on every suggestion**. Each mapping highlights the sentence it relied on, so reviewers can check it in seconds.
+- **No grading by AI**. The system never marks learners as competent or not yet competent. It shows evidence and gaps.
+- **Learner data protected**. Role-based access, encryption and a full log of who viewed, accepted or rejected what.
 
 ## MVP scope
 

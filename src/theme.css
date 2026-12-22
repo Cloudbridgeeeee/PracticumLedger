@@ -1,23 +1,23 @@
 /* Brand tokens for PracticumLedger. Cobalt and butter yellow: a school blazer and a highlighter pen.
    Generated from the theme in src/config/business.ts. */
 @theme {
-  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Rubik", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-sans: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #f7f4ec;
-  --color-surface: #fcfbf8;
-  --color-raised: #e7e5df;
+  --color-canvas: #faf5e5;
+  --color-surface: #fdfbf5;
+  --color-raised: #eae6d9;
   --color-ink: #111936;
-  --color-soft: #515669;
-  --color-faint: #90919a;
+  --color-soft: #525767;
+  --color-faint: #919296;
   --color-line: #111936;
   --color-accent: #2a44a8;
   --color-accent2: #f3c94e;
-  --color-accent3: #f6e5b6;
-  --color-mint: #dcdde3;
+  --color-accent3: #f8e6b2;
+  --color-mint: #dfdedd;
   --color-deep: #1e3179;
-  --color-on-accent: #f7f4ec;
+  --color-on-accent: #faf5e5;
   --color-good: #2f7d5b;
   --color-warn: #c98a1e;
   --color-bad: #c2412d;
@@ -29,6 +29,6 @@
 
 :root {
   color-scheme: light;
-  --display-weight: 600;
+  --display-weight: 800;
   --display-tracking: -0.035em;
 }
